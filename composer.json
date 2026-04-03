@@ -1,0 +1,13 @@
+{
+  "name": "project/tugas-akhir",
+  "description": "Sistem Informasi Penjualan Obat (Native PHP)",
+  "type": "project",
+  "require": {
+    "dompdf/dompdf": "^2.0"
+  },
+  "config": {
+    "preferred-install": "dist",
+    "sort-packages": true
+  }
+}
+
